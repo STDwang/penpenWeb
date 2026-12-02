@@ -267,6 +267,71 @@ export const projects: Project[] = [
     boundary:
       "教学分析工具，与微软同名 GPUView 无隶属关系，不是完整 GPU Profiler。项目说明依据公开 README 与基准文档整理；公开代码不自动代表已核验开源许可证。",
   },
+  {
+    slug: "real-talk",
+    category: "lab",
+    title: "real-talk",
+    eyebrow: "开源 Agent Skill / 决策防线",
+    summary: "证据优先、反迎合的开源立项评估技能：写代码前先盘点本地资产、查重开源与市场数据。",
+    role: "作者与维护者",
+    stack: ["Python", "Agent Skill", "SKILL.md", "MCP"],
+    source: "https://github.com/STDwang/real-talk",
+    outcome: "资产盘点 → 开源查重 → 真实数据举证 → 明确止损/切入判决",
+    focus: "AI 工程化 / 反迎合工作流",
+    sections: [
+      {
+        title: "问题：AI 助手太容易顺着想法开工",
+        paragraphs: [
+          "在用 AI 辅助立项和开发时，最昂贵的浪费往往不是写错几行代码，而是在错误方向上花几天造一个已经有成熟开源替代的轮子。",
+          "real-talk 是一套兼容 Claude Code、Antigravity、Codex 与 Cursor 的开源 Agent Skill：在新立项、从头造轮子或花钱订阅前强制介入，用证据代替迎合。",
+        ],
+      },
+      {
+        title: "工作流设计",
+        paragraphs: [
+          "先运行本机资产盘点脚本检查已有 CLI、MCP 与技能，再检索真实市场行情与高星开源替代，最后输出明确判决（STOP/KILL、REUSE/FORK、PIVOT 或 SMALL BET）并沉淀决策日志。",
+        ],
+        points: [
+          "零依赖脚本盘点本机工具链，避免重复造轮子。",
+          "强制联网查证开源替代与商业化边界，拒绝空泛鼓励。",
+          "可直接复制到各主流 Coding Agent 的 skills 目录即插即用。",
+        ],
+      },
+    ],
+    boundary: "开源 Agent 技能与提示词工程项目，判决结果仅供辅助决策，最终业务与技术取舍由开发者本人拍板。",
+  },
+  {
+    slug: "boss-and-company",
+    category: "lab",
+    title: "BossAndCompany",
+    eyebrow: "开源协议 / 跨 AI 协作",
+    summary: "跨 AI 平台的个人公司 Agent Skill 与工作协议：沉淀任务快照、交接上下文并严格隔离公私边界。",
+    role: "作者与维护者",
+    stack: ["Python", "Agent Skill", "多端协作", "工作流协议"],
+    source: "https://github.com/STDwang/BossAndCompany",
+    outcome: "多端上下文一致 · 公私档案分离 · 任务快照留痕",
+    focus: "跨 Harness 协作 / 个人工程体系",
+    sections: [
+      {
+        title: "问题：多工具切换时的上下文断层",
+        paragraphs: [
+          "独立开发者常在多个本地仓库与不同 AI 工具间切换，容易出现项目进度丢失、私有信息误入公开仓库或重复同步文档的问题。",
+          "BossAndCompany 定义了一套轻量的个人公司协作协议与技能包，让不同 AI 工具围绕同一份任务快照和公私边界协作。",
+        ],
+      },
+      {
+        title: "核心边界",
+        paragraphs: [
+          "通过公开投影与私有档案分离，保证公开主页只展示经确认的项目与链接，而本地路径、凭证与私密档案永远留在本地空间。",
+        ],
+        points: [
+          "统一使用 owner/repo 标识项目，多 checkout 各自追加事件不互踩。",
+          "自动化读写与外发默认关闭，严格由用户开关与确认门禁控制。",
+        ],
+      },
+    ],
+    boundary: "个人开源协作协议与工具集，不含任何私密档案或自动化外发凭证。",
+  },
 
 
   {

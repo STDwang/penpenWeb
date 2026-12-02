@@ -41,8 +41,8 @@
 }
 .hm-hero h1 em { margin-top: .08em; animation: hm-sweep .9s var(--nb-ease) 300ms both; }
 .hm-lead { max-width: 560px; margin-top: 30px; font-size: 15px; line-height: 1.95; color: var(--nb-muted); }
-.hm-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 30px; }
-.hm-actions .button { min-width: 176px; }
+.hm-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.hm-actions .button { min-width: 148px; }
 .hm-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin: 40px 0 0; border-top: 2px solid var(--nb-line); max-width: 640px; }
 .hm-stats > div { padding: 14px 14px 0 0; }
 .hm-stats > div + div { padding-left: 14px; border-left: 2px solid var(--nb-line); }
@@ -158,20 +158,45 @@
 .hm-lab-media { aspect-ratio: 16 / 10; border-bottom: 2px solid var(--nb-line); overflow: hidden; background: var(--nb-paper); }
 .hm-lab-media img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; transition: transform var(--nb-slow) var(--nb-ease); }
 .hm-lab-card:hover .hm-lab-media img { transform: scale(1.06); }
+.hm-lab-codecover {
+  aspect-ratio: 16 / 10; padding: 16px 18px;
+  display: flex; flex-direction: column; justify-content: space-between;
+  background-color: #161412; color: #f4efe6;
+  background-image: radial-gradient(#f4efe618 1px, transparent 1px);
+  background-size: 16px 16px;
+  border-bottom: 2px solid var(--nb-line);
+}
+.hm-lab-repo { font-size: 10px; letter-spacing: .04em; color: #a69c92; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hm-lab-codecover strong { font-size: 22px; font-weight: 800; letter-spacing: -.02em; color: var(--nb-yellow); }
+.hm-lab-outcome { font-size: 11px; line-height: 1.5; color: #d4cec4; }
 .hm-lab-copy { display: flex; flex-direction: column; gap: 10px; flex: 1; padding: 16px 16px 14px; }
 .hm-lab-copy h3 { font-size: 20px; line-height: 1.3; }
 .hm-lab-copy h3 a::after { content: ""; position: absolute; inset: 0; z-index: 1; }
 .hm-lab-copy > p:not(.hm-lab-tags) { font-size: 13px; line-height: 1.75; color: var(--nb-muted); flex: 1; }
 .hm-lab-tags { display: flex; flex-wrap: wrap; gap: 6px; }
 .hm-lab-tags span { font-size: 10px; font-weight: 700; line-height: 1; padding: 5px 7px; background: var(--nb-paper); border: 2px solid var(--nb-line); }
-.hm-lab-links { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; padding-top: 10px; border-top: 2px solid var(--nb-line); font-size: 12px; font-weight: 800; }
+.hm-lab-links { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; padding-top: 10px; border-top: 2px solid var(--nb-line); font-size: 12px; font-weight: 800; }
 .hm-lab-more { display: inline-flex; align-items: center; gap: 6px; margin-right: auto; min-height: 32px; }
 .hm-lab-more .arrow { width: 14px; height: 14px; transition: transform var(--nb-base) var(--nb-ease); }
 .hm-lab-card:hover .hm-lab-more .arrow { transform: translate(3px, -3px); }
 .hm-lab-links a { position: relative; z-index: 2; display: inline-flex; align-items: center; min-height: 32px; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
 .hm-lab-links a:hover { background: var(--nb-yellow); color: #111110; }
+.hm-lab-links a.hm-star-btn {
+  padding: 4px 10px; min-height: 30px; text-decoration: none;
+  background: var(--nb-yellow); color: #111110;
+  border: 2px solid #111110; box-shadow: 2px 2px 0 #111110; border-radius: 4px;
+  font-size: 11px; font-weight: 800; transition: transform var(--nb-fast), box-shadow var(--nb-fast), background var(--nb-fast);
+}
+.hm-lab-links a.hm-star-btn:hover { background: var(--nb-red); color: #fff; transform: translate(1px, 1px); box-shadow: 1px 1px 0 #111110; }
 .hm-lab-links a.is-demo { color: var(--nb-red); }
 .hm-lab-links a.is-demo:hover { color: #111110; }
+.hm-oss-banner {
+  margin-top: 24px; padding: 18px 22px;
+  display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap;
+  background: var(--nb-card); border: var(--nb-border); border-radius: var(--nb-radius); box-shadow: var(--nb-shadow);
+}
+.hm-oss-banner p { font-size: 13.5px; line-height: 1.7; color: var(--nb-muted); }
+.hm-oss-banner strong { color: var(--nb-text); font-weight: 800; }
 
 /* --- 5. 游戏机厅：固定深色带，两种主题下都是「屏幕」 ------------------------- */
 .hm-arcade {
@@ -217,7 +242,7 @@
 .hm-game-actions a.is-primary { background: var(--nb-red); color: #fff; }
 .hm-game-actions a.is-primary:hover { background: var(--nb-yellow); color: #111110; }
 .hm-game-actions span { border-style: dashed; border-color: #f4f1e866; color: var(--hm-dim); }
-.hm-carts { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; padding-top: 8px; }
+.hm-carts { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; padding-top: 8px; }
 .hm-cart { position: relative; display: grid; grid-template-columns: 76px minmax(0, 1fr); grid-template-rows: auto auto; column-gap: 10px; align-items: center; padding: 8px; text-align: left; background: #1c1c1a; color: var(--hm-bone); border: 2px solid #f4f1e84d; border-radius: var(--nb-radius); overflow: hidden; transition: transform var(--nb-base) var(--nb-ease), box-shadow var(--nb-base) var(--nb-ease), border-color var(--nb-fast), background var(--nb-fast); }
 .hm-cart img { grid-row: 1 / 3; width: 76px; height: 48px; object-fit: cover; border: 2px solid #111110; filter: grayscale(1) contrast(1.05); transition: filter var(--nb-base); }
 .hm-cart span { align-self: end; font-size: 10px; font-weight: 800; color: var(--hm-dim); }
