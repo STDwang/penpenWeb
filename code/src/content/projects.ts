@@ -315,47 +315,7 @@ export const projects: Project[] = [
     boundary:
       "早期个人图像工具，非医疗诊断软件。示例图片由本人提供，本地路径已遮盖，玩偶图片原水印保留。图像素材不包含在代码的再授权承诺中；未核验统一许可证，标注为公开代码，不用第三方徽章证明构建状态。",
   },
-  {
-    slug: "deep-sea-garden",
-    category: "lab",
-    title: "深海花园",
-    eyebrow: "个人实验 / WebGPU",
-    summary: "一片完全由代码实时生成的海底世界，没有一张贴图和一个模型文件。",
-    role: "AI 辅助的交互原型探索",
-    stack: ["WebGPU", "WGSL", "WebAudio", "JavaScript"],
-    image: "/images/deep-sea-garden.webp",
-    imageAlt: "深海花园：阳光穿过海藻森林照进海底峡谷的实际运行画面",
-    source: "https://github.com/STDwang/Deep_Sea_Garden",
-    demo: "https://stdwang.github.io/deep-sea-garden/",
-    demoLabel: "在线试玩",
-    demoNote: "需桌面版 Chrome / Edge（WebGPU）；含外海测绘任务与海底日志。国内备用入口见游戏橱窗。",
-    outcome: "GPU 计算着色器雕刻海床 → 程序化生态 → 可交互潜航",
-    focus: "WebGPU 实时生成 / 个人原型",
-    sections: [
-      {
-        title: "从一条鱼到一个海底世界",
-        paragraphs: [
-          "这是一次纯 GPU 程序化生成的探索：海床峡谷、拱门与洞窟由密度场雕刻，海藻、珊瑚、鱼群和蝠鲼在同一套计算着色器里生成，画面里没有一张贴图、也没有一个模型文件。",
-          "项目以 WebGPU 直接绘制，音景由 Web Audio API 实时合成；潜航、声呐、观景切换与摄影都可在浏览器里完成。",
-        ],
-      },
-      {
-        title: "从场景到可完成的任务",
-        paragraphs: [
-          "早期版本只有六个固定机位触发记录，地点之间缺少持续目标。后来在东部划出航道、加入单拱与双拱地标，可游半径从 150 米扩大到 174 米，并加入一条可完成、可保存的外海测绘任务：用声呐定位潮门与双环测站采样，再返回石鲸尾归档。",
-          "海底日志会在到达观景位置时自动记录，菜单可查阅六处地点与游览线索，记录保存在浏览器本地。",
-        ],
-      },
-      {
-        title: "可迁移的经验",
-        paragraphs: [
-          "重点在于把视觉想法转成密度场、生成脚本、碰撞与状态规则，再通过实际画面和试玩反馈迭代。这些是实时图形与交互原型的探索经验，不等同于机器人或传感器仿真经验。",
-        ],
-      },
-    ],
-    boundary:
-      "画面来自本人项目在浏览器中的实际运行截图。线上演示需要设备支持 WebGPU，桌面 Chrome / Edge 体验最佳；小红书小工具版本依赖宿主 WebView 的 WebGPU 支持，发布前需在目标设备检查启动耗时与稳定性。",
-  },
+
 ];
 
 export const workProjects = projects.filter((p) => p.category === "work");
