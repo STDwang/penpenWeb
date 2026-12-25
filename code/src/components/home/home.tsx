@@ -98,7 +98,6 @@ export function Home() {
           <h2 id="hm-contact-title">工程底盘与创意，<br /><em>欢迎一起落地。</em></h2>
           <p>既欢迎 HR / 技术团队交流桌面图形、仿真工具链与 AI 工程化岗位，也欢迎合作方探讨 WebGL / Three.js 互动体验、轻游戏原型及 AI Agent 工作流定制。</p>
           <div className="hm-actions">
-            <Link className="button hm-dark" href="/resume">查看网页简历 (HR) <Arrow /></Link>
             <a className="button" href={`mailto:${person.email}`}>发邮件聊合作 <Arrow /></a>
             <Link className="button" href="/about">完整经历 <Arrow /></Link>
           </div>

@@ -115,10 +115,6 @@ export function Header() {
         <span className="theme-toggle-orb" aria-hidden="true" />
         <span>{theme === "light" ? "黑色主题" : "白色主题"}</span>
       </button>
-      <Link className="header-resume" href="/resume" onClick={() => setOpen(false)}>
-        简历
-        <Arrow />
-      </Link>
       <button
         ref={toggle}
         className="menu-toggle"

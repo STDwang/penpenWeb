@@ -143,7 +143,7 @@ export function HomeStage() {
             <p className="future-overline">03 / ABOUT & CONTACT</p>
             <h2 id="about-stage-title">为复杂系统，<br /><em>找到可靠的表达。</em></h2>
             <p>我从交通仿真平台出发，长期处理业务对象、数据关系、专业交互与运行结果之间的工程问题。下一步，关注机器人、智驾与无人系统的仿真工具链。</p>
-            <div className="about-stage-links"><Link className="button primary" href="/about">阅读完整经历 <Arrow /></Link><Link className="button" href="/resume">查看网页简历 <Arrow /></Link></div>
+            <div className="about-stage-links"><Link className="button primary" href="/about">阅读完整经历 <Arrow /></Link></div>
           </div>
           <div className="about-stage-aside">
             <div><span className="mono">CURRENT PRACTICE</span><strong>C++ / Qt · 仿真平台 · 专业可视化</strong></div>

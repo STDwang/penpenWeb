@@ -134,12 +134,7 @@ export function ProjectDetail({ project: p }: { project: Project }) {
                 查看 GitHub 源码
                 <Arrow />
               </a>
-            ) : (
-              <Link className="button primary" href="/resume">
-                查看完整简历
-                <Arrow />
-              </Link>
-            )}
+            ) : null}
             {p.demo ? (
               <a
                 className="button"

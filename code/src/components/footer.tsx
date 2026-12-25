@@ -9,7 +9,6 @@ export function Contact() {
       <div className="contact-links">
         <a href="tel:13849489395">{person.phone}</a>
         <a href={`mailto:${person.email}`}>{person.email}</a>
-        <TextLink href="/resume">查看简历</TextLink>
       </div>
     </section>
   );

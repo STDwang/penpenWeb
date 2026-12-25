@@ -63,11 +63,10 @@ export function HomeHero({ gameCount }: { gameCount: number }) {
         </h1>
         <p className="hm-lead hm-in" style={{ "--hm-d": "420ms" } as React.CSSProperties}>
           四年 C++ / Qt 商业仿真研发底盘，延伸至浏览器 3D 游戏与 AI Agent 开源工具链。
-          无论你是来试玩作品、查看工程简历，还是探讨项目合作，都可以从这里直接进入。
+          无论你是来试玩作品、了解工程经历，还是探讨项目合作，都可以从这里直接进入。
         </p>
         <div className="hm-actions hm-in" style={{ "--hm-d": "520ms" } as React.CSSProperties}>
           <a className="button primary" href="https://stdwang.github.io/" target="_blank" rel="noreferrer">▶ 试玩 {gameCount} 款作品 <Arrow /></a>
-          <Link className="button" href="/resume">工程简历 (HR) <Arrow /></Link>
           <a className="button" href="#contact">合作与开源 <Arrow /></a>
         </div>
         <dl className="hm-stats hm-in" style={{ "--hm-d": "620ms" } as React.CSSProperties}>

@@ -76,7 +76,6 @@ export default function About() {
             <br />
             多线程 · 性能 · 生命周期 · 兼容性
           </p>
-          <TextLink href="/resume">查看简历</TextLink>
           <hr />
           <h2>学习与积累</h2>
           <p>

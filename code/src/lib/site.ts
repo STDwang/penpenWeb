@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { asset, BASE_PATH } from "@/lib/asset";
+import { BASE_PATH } from "@/lib/asset";
 
 export const person = {
   name: "王帅鹏",
@@ -8,7 +8,6 @@ export const person = {
   email: "1946262980@qq.com",
   github: "https://github.com/STDwang",
   blog: "https://blog.csdn.net/qq_47898198",
-  resume: asset("/resume/wang-shuaipeng.pdf"),
 };
 
 // Only an explicitly verified production origin enables indexing. The switch is

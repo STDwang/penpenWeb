@@ -12,7 +12,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/work",
     "/lab",
     "/about",
-    "/resume",
     ...projects.map(projectPath),
   ].map((path) => ({ url: absoluteUrl(path) }));
 }
