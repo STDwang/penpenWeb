@@ -484,9 +484,8 @@ h1, h2, h3, h4, p, ul, ol, dl, figure {
 
 .pet-roster-foot {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
+  flex-direction: column;
+  gap: 8px;
   padding-top: 10px;
   border-top: 1px solid var(--ui-line);
 }
@@ -495,6 +494,12 @@ h1, h2, h3, h4, p, ul, ol, dl, figure {
   font-size: 11px;
   color: var(--ui-muted);
   line-height: 1.45;
+}
+
+.pet-roster-btns {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
 }
 
 .pet-roster-toggle {

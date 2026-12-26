@@ -15,20 +15,30 @@ export interface PetFrame {
   scale: number;
   away: number;
   hotspot: { x: number; y: number };
+  grip?: { x: number; y: number; g: number } | null;
   pose: { root: { yaw: number } };
+}
+
+export interface PetHitPayload {
+  side: "left" | "right" | "both";
+  x: number;
+  y: number;
 }
 
 export interface PetControllerInstance {
   pointerMove(x: number, y: number, ts: number): void;
   press(btn: "left" | "right" | "both", x: number, y: number, ts: number): void;
   scroll(dx: number, dy: number, ts: number): void;
+  grab(spec?: { height?: number; dy?: number }): boolean;
+  drop(): void;
   trigger(clip: string): void;
   update(dt: number, now: number): PetFrame;
   pointerLeave(): void;
   setBounds(w: number, h: number): void;
   setScale(scale: number): void;
   setReducedMotion(reduced: boolean): void;
-  on(event: string, cb: (payload: { state: string }) => void): () => void;
+  on(event: "state", cb: (payload: { state: string }) => void): () => void;
+  on(event: "hit", cb: (payload: PetHitPayload) => void): () => void;
   attach(target?: Window): () => void;
   readonly state: string;
 }
@@ -57,7 +67,10 @@ export interface PetRigAPI {
 
 export interface PetClipsAPI {
   animal: string;
-  clips: Record<string, { pose: (t: number, yaw?: number) => { root: { yaw: number } } }>;
+  clips: Record<
+    string,
+    { pose: (t: number, yaw?: number) => { root: { yaw: number } } }
+  >;
 }
 
 export interface PetControllerFactory {
