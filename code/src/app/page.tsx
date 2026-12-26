@@ -1,9 +1,9 @@
-import { pageMeta } from "@/lib/site";
+import { pageMeta, person } from "@/lib/site";
 import { Home as HomePage } from "@/components/home/home";
 
 export const metadata = pageMeta(
-  "C++ / 仿真平台工程师",
-  "王帅鹏：四年 C++ / Qt 商业仿真研发，轨道模块、专业编辑器、微中观协同与个人项目。",
+  person.tagline,
+  "PenPen 的游戏橱窗与开源实验室：浏览器直玩独立游戏、开源项目与 3D 桌宠光标，支持水墨国风、日式杂志与复古桌面 OS 一键切换。",
   "/",
 );
 

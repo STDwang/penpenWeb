@@ -2,18 +2,16 @@ import type { Metadata } from "next";
 import { BASE_PATH } from "@/lib/asset";
 
 export const person = {
-  name: "王帅鹏",
-  role: "C++ / 仿真平台工程师",
-  phone: "138 4948 9395",
-  email: "1946262980@qq.com",
+  name: "PenPen",
+  cnMark: "彭",
+  tagline: "独立游戏 · 开源工具 · 图形实验",
+  subtitle: "在浏览器里造世界，也写趁手的工程工具。",
+  email: "emilycarterclaude@gmail.com",
   github: "https://github.com/STDwang",
+  githubHandle: "STDwang",
   blog: "https://blog.csdn.net/qq_47898198",
 };
 
-// Only an explicitly verified production origin enables indexing. The switch is
-// deliberately independent of the hosting platform: GitHub Pages builds never set
-// VERCEL_ENV, so a Vercel-only condition left the published site permanently
-// noindex with localhost share URLs.
 const configuredOrigin = process.env.SITE_URL?.trim();
 
 export const productionUrl = configuredOrigin
@@ -24,13 +22,10 @@ export const productionUrl = configuredOrigin
 
 export const indexable = Boolean(productionUrl);
 
-// metadataBase needs a bare origin; relative asset paths carry the base path.
 export const siteUrl = productionUrl
   ? new URL(productionUrl).origin
   : "http://localhost:3000";
 
-// Absolute page URL that keeps both the host sub path and the trailing slash
-// that `trailingSlash: true` produces in the exported build.
 export function absoluteUrl(path: string) {
   const isFile = /\.[a-z0-9]+$/i.test(path);
   const suffix = isFile
@@ -53,7 +48,7 @@ export function pageMeta(
       ? { canonical: absoluteUrl(path) }
       : undefined,
     openGraph: {
-      title: `${title} · 王帅鹏`,
+      title: `${title} · ${person.name}`,
       description,
       url: absoluteUrl(path),
       type: "website",

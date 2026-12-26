@@ -6,6 +6,8 @@ export type Game = {
   slug: string;
   title: string;
   en: string;
+  genre?: string;
+  hook?: string;
   badge: string;
   route: string;
   tech: string[];
